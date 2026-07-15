@@ -36,6 +36,13 @@ This project implements a complete user details storage system (`UserDetails`) w
 
 The `Loginify` application manages signup, login, session validation, and account viewing using a modern dark UI with gradient backgrounds.
 
+### 0. Hello World & URL Configuration Verification
+- **Paths**: `/` (root) and `/api/account/hello/`
+- **Description**: Verifies URL routing and basic view responses. The root path displays a Django 404 page indicating the active URL configuration patterns, and the hello endpoint returns a simple text string.
+- **Screenshots**:
+  ![Django Root 404 Page](Screenshots/Task3_Django_p1.png)
+  ![Django Hello World Page](Screenshots/Task3_Django_P2.png)
+
 ### 1. Signup / Registration Page
 - **Path**: `/api/account/signup/`
 - **Description**: Allows new users to create accounts using a unique username, email address, and a secure password.
@@ -102,12 +109,17 @@ The application exposes a set of endpoints under `/api/users/` for standard CRUD
 
 You can interact with the database directly using the Django ORM shell. The screenshots illustrate common commands:
 
-### Create and Filter Records
+### Query and Delete Records (Part 1)
+- Using Django shell (`python manage.py shell`) to query all user objects and delete a specific user.
+- **Screenshot**:
+  ![Django ORM Shell Query & Delete](Screenshots/Task4_Django_Part1.png)
+
+### Create and Filter Records (Part 2)
 - Using `UserDetails.objects.create(...)` and `UserDetails.objects.filter(...)` to query instances.
 - **Screenshot**:
   ![Django ORM Shell Create & Filter](Screenshots/Task4_Django_Part2.png)
 
-### Update and Delete Records
+### Update and Delete Records (Part 3)
 - Using `.update(...)` and `.delete()` to alter user data directly via Django shell.
 - **Screenshot**:
   ![Django ORM Shell Update & Delete](Screenshots/Task4_Django_Part3.png)
