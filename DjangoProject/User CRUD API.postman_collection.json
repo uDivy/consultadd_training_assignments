@@ -1,0 +1,156 @@
+{
+  "info": {
+    "_postman_id": "7f647573-bc3a-45c5-80f8-8efce63e8ad2",
+    "name": "User CRUD API",
+    "description": "Endpoints to manage UserDetails CRUD operations",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "5631075"
+  },
+  "item": [
+    {
+      "name": "1. Get All Users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/users/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "users",
+            ""
+          ]
+        },
+        "description": "Retrieves and displays details of all users."
+      },
+      "response": []
+    },
+    {
+      "name": "2. Get a Single User by Email/Name",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/users/get/?email=&name=",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "users",
+            "get",
+            ""
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "",
+              "description": "Email of the user to look up"
+            },
+            {
+              "key": "name",
+              "value": "",
+              "description": "Name/Username of the user (alternative lookup)"
+            }
+          ]
+        },
+        "description": "Retrieves and displays details of a specific user based on their email or username/name."
+      },
+      "response": []
+    },
+    {
+      "name": "3. Update User Details",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"email\": \"\",\n    \"new_username\": \"\",\n    \"new_email\": \"\",\n    \"new_password\": \"\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/users/update/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "users",
+            "update",
+            ""
+          ]
+        },
+        "description": "Updates user details (username, email, or password) identifying the user by their current email or username."
+      },
+      "response": []
+    },
+    {
+      "name": "4. Delete User by Email",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"email\": \"\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/users/delete/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "users",
+            "delete",
+            ""
+          ]
+        },
+        "description": "Deletes a user record by specifying their email."
+      },
+      "response": []
+    }
+  ]
+}

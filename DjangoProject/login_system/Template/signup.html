@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %}Get Started - Loginify{% endblock %}
+
+{% block content %}
+<div class="auth-card animate-scale-up">
+    <div class="auth-header">
+        <div class="logo">L</div>
+        <h1>Get Started</h1>
+        <p>Create an account to access the system</p>
+    </div>
+    
+    <form method="POST" action="{% url 'register' %}" class="auth-form">
+        {% csrf_token %}
+        
+        {% for field in form %}
+        <div class="form-group">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            <div class="input-wrapper">
+                {{ field }}
+            </div>
+            {% if field.help_text %}
+            <span class="field-help">{{ field.help_text|safe }}</span>
+            {% endif %}
+            {% if field.errors %}
+            <span class="field-error">{{ field.errors.0 }}</span>
+            {% endif %}
+        </div>
+        {% endfor %}
+        
+        <button type="submit" class="btn btn-primary">Sign Up</button>
+    </form>
+    
+    <div class="auth-footer">
+        <p>Already have an account? <a href="{% url 'login' %}">Sign In</a></p>
+    </div>
+</div>
+{% endblock %}

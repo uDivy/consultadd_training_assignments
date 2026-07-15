@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Login Success - Loginify{% endblock %}
+
+{% block content %}
+<div class="auth-card dashboard-card animate-scale-up">
+    <div class="auth-header">
+        <div class="user-avatar">{{ user.Username|make_list|first|upper }}</div>
+        <h1>Login Successful!</h1>
+        <p>Welcome back to your workspace</p>
+    </div>
+    
+    <div class="dashboard-content">
+        <div class="info-item">
+            <span class="info-label">Status</span>
+            <span class="info-value text-success">Active Session</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Username</span>
+            <span class="info-value">{{ user.Username }}</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Email Address</span>
+            <span class="info-value">{{ user.Email }}</span>
+        </div>
+    </div>
+    
+    <div class="auth-footer" style="width: 100%;">
+        <a href="{% url 'logout' %}" class="btn btn-secondary">Sign Out</a>
+    </div>
+</div>
+{% endblock %}
