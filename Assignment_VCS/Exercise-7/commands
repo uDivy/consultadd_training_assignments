@@ -1,0 +1,51 @@
+udivy@Divyas-MacBook-Pro Exercise-6 % cd ..
+udivy@Divyas-MacBook-Pro Assignment_VCS % mkdir Exercise-7
+udivy@Divyas-MacBook-Pro Assignment_VCS % cd Exercise-7
+udivy@Divyas-MacBook-Pro Exercise-7 % git init
+Initialized empty Git repository in /Users/udivy/Projects/Consultadd/Assignment_VCS/Exercise-7/.git/
+udivy@Divyas-MacBook-Pro Exercise-7 % touch a.tct
+udivy@Divyas-MacBook-Pro Exercise-7 % mv a.tct a.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % ls
+a.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % touch b.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % git add .
+udivy@Divyas-MacBook-Pro Exercise-7 % git commit -m "Initial commit"
+[main (root-commit) 6d99a62] Initial commit
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a.txt
+ create mode 100644 b.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % touch c.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % git add .
+udivy@Divyas-MacBook-Pro Exercise-7 % git commit -m "Added c.txt"
+[main 7efe6c3] Added c.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 c.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % touch d.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % git add .
+udivy@Divyas-MacBook-Pro Exercise-7 % git commit -m "added d.txt"
+[main 9abd601] added d.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 d.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % git status
+On branch main
+nothing to commit, working tree clean
+udivy@Divyas-MacBook-Pro Exercise-7 % ls
+a.txt	b.txt	c.txt	d.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % git log --oneline                                             
+9abd601 (HEAD -> main) added d.txt
+7efe6c3 Added c.txt
+6d99a62 Initial commit
+udivy@Divyas-MacBook-Pro Exercise-7 % git reset --hard 9abd601
+HEAD is now at 9abd601 added d.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % git reset --hard 7efe6c3
+HEAD is now at 7efe6c3 Added c.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % git log --oneline       
+7efe6c3 (HEAD -> main) Added c.txt
+6d99a62 Initial commit
+udivy@Divyas-MacBook-Pro Exercise-7 % git status              
+On branch main
+nothing to commit, working tree clean
+udivy@Divyas-MacBook-Pro Exercise-7 % ls
+a.txt	b.txt	c.txt
+udivy@Divyas-MacBook-Pro Exercise-7 % 
+

@@ -1,0 +1,148 @@
+udivy@Divyas-MacBook-Pro Assignment_VCS % cd Exercise-5 
+udivy@Divyas-MacBook-Pro Exercise-5 % git init
+Initialized empty Git repository in /Users/udivy/Projects/Consultadd/Assignment_VCS/Exercise-5/.git/
+udivy@Divyas-MacBook-Pro Exercise-5 % ls
+a.txt	b.txt	c.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	a.txt
+	b.txt
+	c.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+udivy@Divyas-MacBook-Pro Exercise-5 % git add a.txt b.txt 
+udivy@Divyas-MacBook-Pro Exercise-5 % git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   a.txt
+	new file:   b.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	c.txt
+
+udivy@Divyas-MacBook-Pro Exercise-5 % git commit -m "Initial Commit"
+[main (root-commit) b6ade2f] Initial Commit
+ Committer: Divya Upadhyay <udivy@Divyas-MacBook-Pro.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a.txt
+ create mode 100644 b.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % git config --global --edit
+udivy@Divyas-MacBook-Pro Exercise-5 % git status                    
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	c.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+udivy@Divyas-MacBook-Pro Exercise-5 % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   a.txt
+	modified:   b.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	c.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+udivy@Divyas-MacBook-Pro Exercise-5 % git stash -m "Stash only a.txt and b.txt" -- a.txt b.txt 
+Saved working directory and index state On main: Stash only a.txt and b.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	c.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+udivy@Divyas-MacBook-Pro Exercise-5 % git stash list
+stash@{0}: On main: Stash only a.txt and b.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % >....                                                                                                                                                                     
+  (use "git rm --cached <file>..." to unstage)
+        new file:   a.txt
+        new file:   b.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        c.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % >....                                                                                                                                                                     
+        new file:   b.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        c.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % >....                                                          
+udivy@Divyas-MacBook-Pro Exercise-5 % git commit -m "Initial Commit"
+[main (root-commit) b6ade2f] Initial Commit
+ Committer: Divya Upadhyay <udivy@Divyas-MacBook-Pro.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a.txt
+ create mode 100644 b.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % git config --global --edit
+udivy@Divyas-MacBook-Pro Exercise-5 % git status                    
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        c.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+udivy@Divyas-MacBook-Pro Exercise-5 % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   a.txt
+        modified:   b.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        c.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+udivy@Divyas-MacBook-Pro Exercise-5 % git stash -m "Stash only a.txt and b.txt" -- a.txt b.txt 
+Saved working directory and index state On main: Stash only a.txt and b.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        c.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+udivy@Divyas-MacBook-Pro Exercise-5 % git stash list
+stash@{0}: On main: Stash only a.txt and b.txt
+udivy@Divyas-MacBook-Pro Exercise-5 % 

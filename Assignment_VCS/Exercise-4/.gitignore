@@ -1,0 +1,11 @@
+# Ignore executable files
+*.exe
+
+# Ignore object files
+*.o
+
+# Ignore Java archive files
+*.jar
+
+# Ignore the whole libraries directory
+libraries/
